@@ -1,6 +1,4 @@
-# Supported Job Boards
-
-## Basic API
+# Basic API
 
 ```ts
 interface Client {
@@ -8,6 +6,8 @@ interface Client {
     getJob(id: string): Job;
 }
 ```
+
+# Boards
 
 ## Lever
 
@@ -23,4 +23,11 @@ const client = new Lever('namegoeshere');
 import { Greenhouse } from 'job-hoarder';
 
 const client = new Greenhouse('namegoeshere');
+```
+
+## Workable
+```ts
+import { Workable } from 'job-hoarder';
+
+const client = new Workable('namegoeshere');
 ```
