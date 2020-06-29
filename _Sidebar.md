@@ -1,5 +1,5 @@
 * [Home](https://github.com/connorgiles/job-hoarder/wiki/)
-* [Supported Boards](https://github.com/connorgiles/job-hoarder/wiki/Supported-Job-Boards)
+* [API](https://github.com/connorgiles/job-hoarder/wiki/Supported-Job-Boards)
   * [Lever](https://github.com/connorgiles/job-hoarder/wiki/Supported-Job-Boards#lever)
   * [Greenhouse](https://github.com/connorgiles/job-hoarder/wiki/Supported-Job-Boards#greenhouse)
   * [Workable](https://github.com/connorgiles/job-hoarder/wiki/Supported-Job-Boards#workable)
